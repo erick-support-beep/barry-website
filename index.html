@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+
+    <!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    
+<!------------------------------------------HERO SECTION---------------------------->
+
+<section class="hero">
+
+<!-- Background Video -->
+<video autoplay muted loop playsinline>
+    <source src="video/Untitled design (73).mp4" type="video/mp4">
+</video>
+
+<!-- Navbar -->
+<div class="navbar">
+    <div class="nav-links">
+        <a href="#">Home</a>
+        <a href="#">About Us</a>
+        <a href="#">Vacation Rentals</a>
+        <a href="#">Gallery</a>
+        <a href="#">Attraction</a>
+        <a href="#">Property Management</a>
+        <a href="#">Reviews</a>
+        <a href="#">Contact Us</a>
+    </div>
+    <a href="#booking" class="book-btn">Book Now</a>
+</div>
+
+<!-- Hero Content -->
+<div class="hero-content">
+  
+   <!-- Logo -->
+    <img src="LOGO/Kaha Lani (1)-Photoroom (1).png" alt="Logo" class="hero-logo">
+    <h1>Oceanfront Escape on Kauai's Coconut Coast</h1>
+    <p>
+        Breathtaking Pacific sunrise views, steps from the beach —
+        perfect for couples or small families.
+    </p>
+
+    <div class="booking-bar" id="booking">
+        <div class="booking-item">
+            <input type="date" id="checkin">
+        </div>
+        <div class="booking-item">
+            <input type="date" id="checkout">
+        </div>
+        <div class="booking-item">
+            <input type="number" id="guests" placeholder="Guests" min="1">
+        </div>
+        <button class="search-btn" onclick="searchBooking()">
+            Check Availability
+        </button>
+    </div>
+</div>
+
+</section>
+
+<script>
+
+/* Smooth Scroll for Book Now */
+document.querySelector('.book-btn').addEventListener('click', function(e){
+    e.preventDefault();
+    document.querySelector('#booking').scrollIntoView({
+        behavior:'smooth'
+    });
+});
+
+/* Booking Validation */
+function searchBooking(){
+
+    let checkin = document.getElementById("checkin").value;
+    let checkout = document.getElementById("checkout").value;
+    let guests = document.getElementById("guests").value;
+
+    if(!checkin || !checkout || !guests){
+        alert("Please fill all booking details.");
+        return;
+    }
+
+    if(checkout <= checkin){
+        alert("Checkout date must be after Check-in date.");
+        return;
+    }
+
+    alert(
+        "Searching availability:\n\n" +
+        "Check-in: " + checkin + "\n" +
+        "Check-out: " + checkout + "\n" +
+        "Guests: " + guests
+    );
+}
+
+</script>
+
+<!-----------------------------------GALLERY SECTION----------------------------->
+
+<section class="gallery-section">
+    <div class="gallery-container">
+        <div class="gallery-track">
+
+            <!-- 10 ORIGINAL CARDS -->
+            <div class="gallery-card"><img src="IMAGES/BERRY PROPERTY IMAGE 1  8.avif"></div>
+            <div class="gallery-card"><img src="IMAGES/BERRY PROPERTY IMAGE 1  10.avif"></div>
+            <div class="gallery-card"><img src="IMAGES/BERRY PROPERTY IMAGE 1  12.avif"></div>
+            <div class="gallery-card"><img src="IMAGES/BERRY PROPERTY IMAGE 1.webp"></div>
+            <div class="gallery-card"><img src="IMAGES/BERRY PROPERTY IMAGE 2.avif"></div>
+            <div class="gallery-card"><img src="IMAGES/BERRY PROPERTY IMAGE 3.avif"></div>
+            <div class="gallery-card"><img src="IMAGES/BERRY PROPERTY IMAGE 9.webp"></div>
+            <div class="gallery-card"><img src="IMAGES/BERRY PROPERTY IMAGE 14.avif"></div>
+            <div class="gallery-card"><img src="IMAGES/BERRY PROPERTY IMAGE 15.webp"></div>
+            <div class="gallery-card"><img src="IMAGES/BERRY PROPERTY IMAGE 17.avif"></div>
+
+          
+           <div class="gallery-card"><img src="IMAGES/BERRY PROPERTY IMAGE 1  8.avif"></div>
+            <div class="gallery-card"><img src="IMAGES/BERRY PROPERTY IMAGE 1  10.avif"></div>
+            <div class="gallery-card"><img src="IMAGES/BERRY PROPERTY IMAGE 1  12.avif"></div>
+            <div class="gallery-card"><img src="IMAGES/BERRY PROPERTY IMAGE 1.webp"></div>
+            <div class="gallery-card"><img src="IMAGES/BERRY PROPERTY IMAGE 2.avif"></div>
+            <div class="gallery-card"><img src="IMAGES/BERRY PROPERTY IMAGE 3.avif"></div>
+            <div class="gallery-card"><img src="IMAGES/BERRY PROPERTY IMAGE 9.webp"></div>
+            <div class="gallery-card"><img src="IMAGES/BERRY PROPERTY IMAGE 14.avif"></div>
+            <div class="gallery-card"><img src="IMAGES/BERRY PROPERTY IMAGE 15.webp"></div>
+            <div class="gallery-card"><img src="IMAGES/BERRY PROPERTY IMAGE 17.avif"></div>
+
+
+        </div>
+    </div>
+</section>
+
+<!-----------------------------------ABOUT US----------------------------->
+
+<section class="arrival-section">
+
+    <div class="arrival-content">
+
+        <h2>We await your arrival</h2>
+        <h4>Romantic Escapes – Island Getaways – Peaceful Retreats</h4>
+
+        <div class="arrival-cards">
+
+            <div class="arrival-card">
+                <img src="IMAGES/BERRY PROPERTY IMAGE 1.webp">
+            </div>
+
+            <div class="arrival-card">
+                <img src="IMAGES/BERRY PROPERTY IMAGE 2.avif">
+            </div>
+
+            <div class="arrival-card">
+                <img src="IMAGES/BERRY PROPERTY IMAGE 3.avif">
+            </div>
+
+            <div class="arrival-card">
+                <img src="IMAGES/BERRY PROPERTY IMAGE 9.webp">
+            </div>
+
+        </div>
+
+        <div class="arrival-text">
+            Wake each morning to panoramic Pacific views and unwind in the evenings
+            with gentle ocean breezes in a serene, elevated setting.
+            Wake each morning to panoramic Pacific views and unwind in the evenings
+            with gentle ocean breezes in a serene, elevated setting.
+        </div>
+
+    </div>
+
+</section>
+
+
+<!--------------------------------------PROPERTY SECTION-------------------------->
+
+
+<section class="property-section">
+
+<div class="property-wrapper">
+
+    <!-- LEFT CARD -->
+    <div class="property-card">
+        <img src="IMAGES/BERRY PROPERTY IMAGE 2.avif">
+        <div class="property-info">
+            <h4>Kaha Lani 304 Condo: Majestic Pacific sunrise</h4>
+            <p>Lihue, Hawaii, United States</p>
+            <p>4 Guests | 1 Bedroom | 2 Beds | 1.5 Bathrooms</p>
+            <button>View more →</button>
+        </div>
+    </div>
+
+    <!-- RIGHT BIG CARD -->
+    <div class="property-details">
+
+        <h2>Vacation Home</h2>
+        <h3>Pacific Sunrise Resort on the Coconut Coast • 1BR/1½ B.</h3>
+
+        <p>
+        ***THE RESORT*** - Kaha Lani: Hawaiian translation – "Heavenly Place."
+        It's like no other resort on Kauai. Surrounded by sprawling,
+        manicured tropical grounds, this Bali Style Resort is breath taking.
+        At the Ocean edge and so secluded, the property is nestled between
+        the Ocean, Lydgate Park, and the award-winning oceanfront Wailua Golf Course.
+        </p>
+
+        <!-- FEATURES -->
+        <div class="features">
+            <div class="feature-box">1 Bedroom</div>
+            <div class="feature-box">1.5 Bathrooms</div>
+            <div class="feature-box">Ocean View</div>
+            <div class="feature-box">2 Guests</div>
+            <div class="feature-box">Free WiFi</div>
+            <div class="feature-box">Pool Access</div>
+        </div>
+
+        <!-- THUMBNAILS -->
+        <div class="thumbnails">
+            <img src="IMAGES/BERRY PROPERTY IMAGE 3.avif">
+            <img src="IMAGES/BERRY PROPERTY IMAGE 9.webp">
+            <img src="IMAGES/BERRY PROPERTY IMAGE 15.webp">
+            <img src="IMAGES/BERRY PROPERTY IMAGE 17.avif">
+            <img src="IMAGES/BERRY PROPERTY IMAGE 1  10.avif">
+             <img src="IMAGES/BERRY PROPERTY IMAGE 15.webp">
+            <img src="IMAGES/BERRY PROPERTY IMAGE 17.avif">
+            <img src="IMAGES/BERRY PROPERTY IMAGE 1  10.avif">
+        </div>
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+<!--------------------------------3d panaroma------------------------->
+
+<!-- ===== Explore Section with Parallax ===== -->
+<section class="explore-section">
+
+  <div class="explore-overlay"></div>
+
+  <div class="explore-content">
+    <h2>Explore</h2>
+    <a href="#" class="explore-btn">Enjoy your holidays</a>
+
+    <!-- ===== Panorama 3D Carousel Section ===== -->
+    <section class="panorama-section">
+      
+      <div class="carousel" id="carousel">
+        <div class="slide">
+          <img src="attraction/unnamed (1).webp" alt="">
+        </div>
+        <div class="slide">
+          <img src="attraction/unnamed (2).webp" alt="">
+        </div>
+        <div class="slide">
+          <img src="attraction/unnamed (3).webp" alt="">
+        </div>
+        <div class="slide">
+          <img src="attraction/unnamed (4).webp" alt="">
+        </div>
+        <div class="slide">
+          <img src="attraction/unnamed (5).webp" alt="">
+        </div>
+        <div class="slide">
+          <img src="attraction/unnamed (6).webp" alt="">
+        </div>
+        <div class="slide">
+          <img src="attraction/unnamed (7).webp" alt="">
+        </div>
+        <div class="slide">
+          <img src="attraction/unnamed (8).webp" alt="">
+        </div>
+        <div class="slide">
+          <img src="attraction/unnamed (9).webp" alt="">
+        </div>
+        <div class="slide">
+          <img src="attraction/unnamed (1).webp" alt="">
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+</section>
+
+<script type="module">
+  import { Snap } from "https://esm.sh/vevet@5";
+
+  const container = document.getElementById("carousel");
+
+  const carousel = new Snap({
+    container,
+    direction: "horizontal",
+    grabCursor: true,
+    centered: true,
+    loop: true,
+    gap: 10,
+    freemode: true
+  });
+
+  carousel.on("update", () => {
+    const depth = 200;
+    const rotation = 20;
+    const scale = 1 / (180 / rotation);
+    const halfAngle = (rotation * Math.PI) / 180 / 2;
+
+    carousel.slides.forEach(({ element, coord, progress, size }) => {
+      const factor = 1 - Math.cos(progress * scale * Math.PI);
+
+      const xOffset = progress * (size / 3) * factor;
+      const zOffset =
+        ((size * 0.5) / Math.sin(halfAngle)) * factor - depth;
+      const rotateY = progress * rotation;
+
+      element.style.transform = `
+        translateX(${coord + xOffset}px)
+        translateZ(${zOffset}px)
+        rotateY(${rotateY}deg)
+      `;
+    });
+  });
+
+  container.classList.add("ready");
+</script>
+
+<!-----------------------------Making new memories---------------------------->
+
+<section class="memories-section">
+  <h2 class="memories-title">Making New Memories</h2>
+
+  <div class="memories-grid">
+    <!-- Card 1 -->
+    <div class="memory-card">
+      <div class="icon-circle">
+        <img src="new memories/water-solid.webp" alt="Water Park">
+      </div>
+      <h3>WATER PARK & AMUSEMENTS</h3>
+      <p>
+        Seaside Heights is home to the Breakwater Beach Water Park & Wave Pool
+        along with the famous boardwalk that is complete with games of chance,
+        arcades, miniature golf, world class rides and all the favorite
+        boardwalk foods that we have all learned to love.
+      </p>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="memory-card">
+      <div class="icon-circle">
+        <img src="new memories/umbrella-beach-solid.webp" alt="Beaches">
+      </div>
+      <h3>BEACHES</h3>
+      <p>
+        Home to nearly 7 different ocean & bay beaches and one of National
+        Geographics top 10 beaches located just minutes away at Island Beach
+        State Park. Surf, Fish & Sun along these beautiful white sand beaches.
+        Deep Sea, Surf Fishing and Blue claw crabbing are all a stones throw
+        away.
+      </p>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="memory-card">
+      <div class="icon-circle">
+        <img src="new memories/swimmer-solid.webp" alt="Watersports">
+      </div>
+      <h3>WATERSPORTS</h3>
+      <p>
+        Enjoy waverunning, jet skis, eco kayaking boogie boards and paddle
+        boards along both the ocean and bay shorelines.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!--------------------------------Oceanfront Escape Experience---------------------->
+
+<!--------------------------The lazy river experience-------------------------->
+
+<section class="lazy-river-section">
+  <div class="lazy-overlay">
+    <h2 class="lazy-title">Oceanfront Escape Experience</h2>
+
+    <div class="features-grid">
+      <!-- Row 1 -->
+      <div class="feature">
+        <div class="icon-circle">
+          <img src="ocean front escape/swimming-pool-solid.webp" alt="Pool">
+        </div>
+        <span>Pool</span>
+      </div>
+
+      <div class="feature divider">
+        <div class="icon-circle">
+          <img src="ocean front escape/wifi-solid.webp" alt="Free WiFi">
+        </div>
+        <span>Free WiFi</span>
+      </div>
+
+      <div class="feature divider">
+        <div class="icon-circle">
+          <img src="ocean front escape/ic-luxury-travel.svg" alt="Luxury Travel">
+        </div>
+        <span>Luxury Travel</span>
+      </div>
+
+      <div class="feature divider">
+        <div class="icon-circle">
+          <img src="ocean front escape/paw-solid.webp" alt="Lazy Paws">
+        </div>
+        <span>Lazy Paws</span>
+      </div>
+
+      <!-- Row 2 -->
+      <div class="feature">
+        <div class="icon-circle">
+          <img src="ocean front escape/store-icon.webp" alt="Concierge">
+        </div>
+        <span>Beach Bucket Concierge Service</span>
+      </div>
+
+      <div class="feature divider">
+        <div class="icon-circle">
+          <img src="ocean front escape/store-icon.webp" alt="Insurance">
+        </div>
+        <span>Vacation Travel Insurance</span>
+      </div>
+
+      <div class="feature divider">
+        <div class="icon-circle">
+          <img src="ocean front escape/experience.webp" alt="Experience">
+        </div>
+        <span>30 Years Vacation Experience</span>
+      </div>
+
+      <div class="feature divider">
+        <div class="icon-circle">
+          <img src="ocean front escape/experience.webp" alt="Cleaning">
+        </div>
+        <span>Professional Cleaning</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!----------------------------Testimonial----------------------------->
+
+<section class="testimonial-section">
+  <h2 class="testimonial-title">
+    WHAT ARE<br>PEOPLE SAYING?
+  </h2>
+
+  <div class="testimonial-slider">
+    <div class="testimonial-track">
+
+      <!-- CARD 1 -->
+      <div class="testimonial-card">
+        <img src="IMAGES/BERRY PROPERTY IMAGE 1  8.avif" alt="">
+        <div class="stars">★★★★☆</div>
+        <p class="text">
+          “Crisp and refreshing! The subtle fizz and clean taste make it my
+          go-to drink after workouts. A perfect guilt-free indulgence.”
+        </p>
+        <span class="name">Aaron Finch</span>
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="testimonial-card">
+        <img src="IMAGES/BERRY PROPERTY IMAGE 1  10.avif" alt="">
+        <div class="stars">★★★★☆</div>
+        <p class="text">
+          “Absolutely love it! The sparkling water is light, bubbly, and
+          perfect for pairing with meals. My new favorite beverage!”
+        </p>
+        <span class="name">Justin Carl</span>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="testimonial-card">
+        <img src="IMAGES/BERRY PROPERTY IMAGE 1  12.avif" alt="">
+        <div class="stars">★★★★☆</div>
+        <p class="text">
+          “The best sparkling water I’ve tried! It has just the right amount
+          of fizz and tastes great on its own or with a splash of lemon.”
+        </p>
+        <span class="name">Robin Peterson</span>
+      </div>
+
+      <!-- CARD 4 -->
+      <div class="testimonial-card">
+        <img src="IMAGES/BERRY PROPERTY IMAGE 1.webp" alt="">
+        <div class="stars">★★★★★</div>
+        <p class="text">
+          “Refreshing and hydrating! It’s a great alternative to sugary sodas,
+          and the packaging is sleek and eco-friendly too.”
+        </p>
+        <span class="name">Kim Carlos</span>
+      </div>
+
+      <!-- CARD 5 -->
+      <div class="testimonial-card">
+        <img src="IMAGES/BERRY PROPERTY IMAGE 2.avif" alt="">
+        <div class="stars">★★★★☆</div>
+        <p class="text">
+          “Clean taste, zero heaviness, and perfect bubbles. I drink it daily
+          without any guilt.”
+        </p>
+        <span class="name">Christin Slay</span>
+      </div>
+
+      <!-- CARD 6 -->
+      <div class="testimonial-card">
+        <img src="IMAGES/BERRY PROPERTY IMAGE 3.avif" alt="">
+        <div class="stars">★★★★☆</div>
+        <p class="text">
+          “Clean taste, zero heaviness, and perfect bubbles. I drink it daily
+          without any guilt.”
+        </p>
+        <span class="name">Mark Cullen</span>
+      </div>
+
+      <!-- CARD 7 -->
+      <div class="testimonial-card">
+        <img src="IMAGES/BERRY PROPERTY IMAGE 9.webp" alt="">
+        <div class="stars">★★★★☆</div>
+        <p class="text">
+          “Clean taste, zero heaviness, and perfect bubbles. I drink it daily
+          without any guilt.”
+        </p>
+        <span class="name">Rob Hudson</span>
+      </div>
+
+      <!-- CARD 8 -->
+      <div class="testimonial-card">
+        <img src="IMAGES/BERRY PROPERTY IMAGE 15.webp" alt="">
+        <div class="stars">★★★★☆</div>
+        <p class="text">
+          “Clean taste, zero heaviness, and perfect bubbles. I drink it daily
+          without any guilt.”
+        </p>
+        <span class="name">Pinny Carlton</span>
+      </div>
+
+      <!-- CARD 9 -->
+      <div class="testimonial-card">
+        <img src="IMAGES/BERRY PROPERTY IMAGE 15.webp" alt="">
+        <div class="stars">★★★★☆</div>
+        <p class="text">
+          “Clean taste, zero heaviness, and perfect bubbles. I drink it daily
+          without any guilt.”
+        </p>
+        <span class="name">Tina Sprinkler</span>
+      </div>
+
+      <!-- CARD 10 -->
+      <div class="testimonial-card">
+        <img src="IMAGES/BERRY PROPERTY IMAGE 17.avif" alt="">
+        <div class="stars">★★★★☆</div>
+        <p class="text">
+          “Clean taste, zero heaviness, and perfect bubbles. I drink it daily
+          without any guilt.”
+        </p>
+        <span class="name">James Cobbe</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-----------------------------------Property management---------------------------------->
+
+<!-- ================= Property Management Section ================= -->
+
+<section class="property-management">
+
+  <div class="pm-overlay"></div>
+
+  <div class="pm-container">
+    <div class="pm-content">
+      
+      <span class="pm-subtitle">
+        What behind our brand promise? Everything.
+      </span>
+
+      <h2 class="pm-title">
+        PROPERTY MANAGEMENT
+      </h2>
+
+      <p>
+        It's true. Our property managers are the best in the industry. 
+        From our detailed on-boarding process to our industry-leading booking software, 
+        award-winning marketing and in-house maintenance team, we deliver exceptional 
+        service and increasing revenue.
+      </p>
+
+      <p>
+        Our team is led by certified Revenue Managers and our success is measured 
+        by the consistent revenue we deliver to our owners. Our clients rest easy 
+        knowing that their homes, as well as their rental guests, are well in hand. 
+        Contact us today to learn more about our San Antonio, Texas and Home Over Hotels vacation rentals.
+      </p>
+
+      <a href="#" class="pm-btn">JOIN OUR PORTFOLIO</a>
+
+    </div>
+  </div>
+
+</section>
+
+<!-------------------------------------FAQ SECTION---------------------------->
+
+<!----------------------------Faq Section------------------------------->
+
+<section class="faq-section">
+  <span class="faq-subtitle">HAVE ANY QUESTIONS?</span>
+  <h2 class="faq-title">Frequently Asked Questions</h2>
+
+  <div class="faq-list">
+
+    <!-- FAQ ITEM 1 -->
+    <div class="faq-item">
+      <div class="faq-question">
+        <span>1. What is included in the vacation rental?</span>
+        <button class="faq-toggle"></button>
+      </div>
+      <div class="faq-answer">
+        <p>
+          The vacation rental includes fully furnished rooms, a equipped
+          kitchen, high-speed WiFi, fresh linens, towels, parking, and access
+          to all listed amenities.
+        </p>
+      </div>
+    </div>
+
+    <!-- FAQ ITEM 2 -->
+    <div class="faq-item">
+      <div class="faq-question">
+        <span>2. What are the check-in and check-out times?</span>
+        <button class="faq-toggle"></button>
+      </div>
+      <div class="faq-answer">
+        <p>
+          Check-in starts at 3:00 PM and check-out is by 11:00 AM. Early check-in
+          or late check-out may be available upon request.
+        </p>
+      </div>
+    </div>
+
+    <!-- FAQ ITEM 3 -->
+    <div class="faq-item">
+      <div class="faq-question">
+        <span>3. Is the property family-friendly?</span>
+        <button class="faq-toggle"></button>
+      </div>
+      <div class="faq-answer">
+        <p>
+          Yes, the property is completely family-friendly and suitable for
+          guests of all ages, including children.
+        </p>
+      </div>
+    </div>
+
+    <!-- FAQ ITEM 4 -->
+    <div class="faq-item">
+      <div class="faq-question">
+        <span>4. Are pets allowed at the vacation rental?</span>
+        <button class="faq-toggle"></button>
+      </div>
+      <div class="faq-answer">
+        <p>
+          Select properties are pet-friendly. Please review the listing details
+          or contact us directly to confirm pet policies.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<script>
+  document.querySelectorAll(".faq-item").forEach(item => {
+    const toggle = item.querySelector(".faq-toggle");
+
+    toggle.addEventListener("click", () => {
+      item.classList.toggle("active");
+    });
+  });
+</script>
+
+</body>
+</html>
